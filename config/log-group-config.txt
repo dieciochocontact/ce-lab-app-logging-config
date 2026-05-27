@@ -1,0 +1,12 @@
+Log Group Name: /aws/application/api
+Region: us-east-1
+Retention: 30 days
+Log Stream: {instance_id}
+
+# Create log group command:
+aws logs create-log-group --log-group-name /aws/application/api
+
+# Set retention policy command:
+aws logs put-retention-policy \
+  --log-group-name /aws/application/api \
+  --retention-in-days 30

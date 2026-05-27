@@ -1,0 +1,41 @@
+[
+  {
+    "timestamp": "2024-01-20T14:00:00Z",
+    "level": "info",
+    "event": "application_started",
+    "port": 5000
+  },
+  {
+    "timestamp": "2024-01-20T14:01:00Z",
+    "level": "info",
+    "event": "request_received",
+    "correlation_id": "abc-123",
+    "path": "/",
+    "method": "GET",
+    "ip": "192.168.1.1"
+  },
+  {
+    "timestamp": "2024-01-20T14:02:00Z",
+    "level": "info",
+    "event": "health_check",
+    "status": "healthy"
+  },
+  {
+    "timestamp": "2024-01-20T14:03:00Z",
+    "level": "info",
+    "event": "order_created",
+    "correlation_id": "def-456",
+    "order_id": "ord-12345678",
+    "amount": 99.99,
+    "items": 3,
+    "user_id": "user-123"
+  },
+  {
+    "timestamp": "2024-01-20T14:04:00Z",
+    "level": "error",
+    "event": "order_failed",
+    "correlation_id": "ghi-789",
+    "error": "Database connection timeout",
+    "user_id": "user-456"
+  }
+]

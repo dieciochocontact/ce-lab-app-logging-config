@@ -1,0 +1,16 @@
+Retention Policy Configuration
+
+Log Group: /aws/application/api
+Retention Period: 30 days
+
+Reason: 30 days is sufficient for debugging and incident investigation.
+Logs older than 30 days are automatically deleted to reduce costs.
+
+# Apply retention policy:
+aws logs put-retention-policy \
+  --log-group-name /aws/application/api \
+  --retention-in-days 30
+
+# Verify:
+aws logs describe-log-groups \
+  --log-group-name-prefix /aws/application/api
